@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Customer Analysis Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; color: #333; }
+    .header { background: #1D9E75; color: white; padding: 32px 40px; }
+    .header h1 { margin: 0; font-size: 28px; }
+    .header p { margin: 6px 0 0; opacity: 0.85; font-size: 14px; }
+    .container { max-width: 960px; margin: 32px auto; padding: 0 20px; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
+    .metric-card { background: white; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .metric-card .num { font-size: 28px; font-weight: 700; color: #1D9E75; }
+    .metric-card .label { font-size: 13px; color: #888; margin-top: 4px; }
+    .section { background: white; border-radius: 10px; padding: 24px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .section h2 { font-size: 18px; margin: 0 0 16px; color: #1D9E75; border-bottom: 2px solid #e0f5ed; padding-bottom: 8px; }
+    .dashboard-img { width: 100%; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { background: #1D9E75; color: white; padding: 10px 14px; text-align: left; }
+    td { padding: 10px 14px; border-bottom: 1px solid #f0f0f0; }
+    tr:hover td { background: #f9f9f9; }
+    .insights li { margin-bottom: 10px; line-height: 1.6; }
+    .footer { text-align: center; padding: 24px; font-size: 13px; color: #aaa; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🛒 Store Customer Analysis Report</h1>
+    <p>Generated on May 16, 2026 &nbsp;|&nbsp; Python Data Analysis Project</p>
+  </div>
+
+  <div class="container">
+
+    <div class="metrics">
+      <div class="metric-card"><div class="num">200</div><div class="label">Total Customers</div></div>
+      <div class="metric-card"><div class="num">141</div><div class="label">Active Customers</div></div>
+      <div class="metric-card"><div class="num">₹51.3L</div><div class="label">Total Revenue</div></div>
+      <div class="metric-card"><div class="num">₹25,632</div><div class="label">Avg Spend / Customer</div></div>
+      <div class="metric-card"><div class="num">Chennai</div><div class="label">Top City</div></div>
+      <div class="metric-card"><div class="num">Home & Kitchen</div><div class="label">Top Category</div></div>
+    </div>
+
+    <div class="section">
+      <h2>📊 Full Dashboard</h2>
+      <img src="dashboard.png" class="dashboard-img" alt="Dashboard">
+    </div>
+
+    <div class="section">
+      <h2>🏆 Top 10 Customers</h2>
+      <table>
+        <tr><th>#</th><th>Name</th><th>City</th><th>Total Spent</th><th>Tier</th></tr>
+        
+    <tr>
+      <td>1</td>
+      <td>Sandra Riley</td>
+      <td>Hyderabad</td>
+      <td>₹49,868</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Kimberly Turner</td>
+      <td>Mumbai</td>
+      <td>₹49,798</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Michael Wilson</td>
+      <td>Kolkata</td>
+      <td>₹49,426</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Monica Brown</td>
+      <td>Ahmedabad</td>
+      <td>₹49,046</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Frank Shah</td>
+      <td>Delhi</td>
+      <td>₹48,928</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Manuel Rush</td>
+      <td>Delhi</td>
+      <td>₹48,671</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Tina Jackson</td>
+      <td>Jaipur</td>
+      <td>₹48,465</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Kimberly Suarez</td>
+      <td>Chennai</td>
+      <td>₹48,426</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Rebekah Washington</td>
+      <td>Delhi</td>
+      <td>₹47,886</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Rebecca Simpson</td>
+      <td>Pune</td>
+      <td>₹47,882</td>
+      <td><span style="padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#FFD700;color:#5a3e00">Gold</span></td>
+    </tr>
+      </table>
+    </div>
+
+    <div class="section insights">
+      <h2>💡 Key Insights</h2>
+      <ul>
+        <li><strong>Chennai</strong> is the highest revenue-generating city in your store network.</li>
+        <li><strong>Home & Kitchen</strong> is the most popular product category by total revenue.</li>
+        <li><strong>141</strong> out of 200 customers are currently active (70%).</li>
+        <li>The average customer spends <strong>₹25,632</strong> in total across all purchases.</li>
+        <li>Gold tier customers represent your most loyal and high-value segment — focus retention efforts here.</li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="footer">Store Customer Analysis Project &mdash; Built with Python, pandas & matplotlib</div>
+</body>
+</html>

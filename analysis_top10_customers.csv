@@ -1,0 +1,11 @@
+,customer_id,name,city,total_spent,total_purchases,customer_tier
+1,CUST0015,Sandra Riley,Hyderabad,49867.63,15,Gold
+2,CUST0154,Kimberly Turner,Mumbai,49798.41,20,Gold
+3,CUST0131,Michael Wilson,Kolkata,49426.49,25,Gold
+4,CUST0078,Monica Brown,Ahmedabad,49045.74,9,Gold
+5,CUST0136,Frank Shah,Delhi,48927.72,28,Gold
+6,CUST0123,Manuel Rush,Delhi,48670.77,2,Gold
+7,CUST0033,Tina Jackson,Jaipur,48465.31,1,Gold
+8,CUST0158,Kimberly Suarez,Chennai,48426.24,13,Gold
+9,CUST0082,Rebekah Washington,Delhi,47885.64,50,Gold
+10,CUST0005,Rebecca Simpson,Pune,47882.05,14,Gold
