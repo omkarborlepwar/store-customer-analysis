@@ -1,0 +1,11 @@
+,customer_id,name,city,total_spent,total_purchases,customer_tier
+1,CUST0015,Russell Chavez,Hyderabad,49867.63,15,Gold
+2,CUST0154,Mark Hinton,Mumbai,49798.41,20,Gold
+3,CUST0131,Michael Butler,Kolkata,49426.49,25,Gold
+4,CUST0078,Rebecca Mclean,Ahmedabad,49045.74,9,Gold
+5,CUST0136,John Fernandez,Delhi,48927.72,28,Gold
+6,CUST0123,Wendy Oneill,Delhi,48670.77,2,Gold
+7,CUST0033,Jesus Wright,Jaipur,48465.31,1,Gold
+8,CUST0158,Laura Stephens,Chennai,48426.24,13,Gold
+9,CUST0082,Shelby Johnson,Delhi,47885.64,50,Gold
+10,CUST0005,William Holt,Pune,47882.05,14,Gold

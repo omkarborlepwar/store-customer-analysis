@@ -1,0 +1,5 @@
+pandas>=1.5
+faker>=18
+matplotlib>=3.7
+seaborn>=0.12
+streamlit>=1.28

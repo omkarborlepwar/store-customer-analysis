@@ -1,0 +1,201 @@
+customer_id,name,email,phone,age,gender,city,join_date,total_purchases,total_spent,preferred_category,loyalty_points,is_active
+CUST0001,Sara Smith,awilliams@example.net,432.673.1431x0358,58,Male,Mumbai,2024-11-06,48,14113.95,Clothing,1143,True
+CUST0002,Melissa Brown,kprice@example.net,+1-387-255-7824,61,Other,Jaipur,2024-12-29,6,29729.38,Electronics,244,True
+CUST0003,Sabrina Simpson,walkerdiane@example.net,606-919-3143,31,Male,Jaipur,2026-02-11,39,1813.53,Clothing,4464,False
+CUST0004,Jennifer Nguyen,markramirez@example.com,001-351-994-6551x290,32,Female,Nagpur,2024-05-10,18,40566.81,Electronics,1307,False
+CUST0005,William Holt,cassandra55@example.com,001-235-277-2246x2508,39,Female,Pune,2025-08-17,14,47882.05,Groceries,837,True
+CUST0006,Troy Gomez,robertsonjason@example.net,001-833-475-8484x2653,42,Male,Hyderabad,2023-12-11,23,30384.44,Electronics,3763,True
+CUST0007,Michele Pierce,bmiller@example.net,001-817-526-0981x46360,42,Male,Jaipur,2023-07-17,19,41555.53,Sports,2962,True
+CUST0008,David Villarreal,patricia75@example.net,001-932-476-6404x8595,63,Male,Mumbai,2025-06-16,43,11780.96,Groceries,653,True
+CUST0009,Reginald Flores,anitarose@example.com,+1-200-480-9725x5944,24,Female,Chennai,2023-10-22,30,31966.38,Groceries,1332,True
+CUST0010,Brett Duarte,jeffrey62@example.net,(607)967-8241x0944,40,Male,Chennai,2025-06-23,45,46864.4,Electronics,4990,True
+CUST0011,Lisa Scott,whodge@example.net,(256)414-4784x88413,52,Other,Bangalore,2024-02-13,11,23381.88,Groceries,4562,True
+CUST0012,Sandra Lopez,averytimothy@example.org,001-384-500-4859x9137,61,Female,Mumbai,2024-08-26,15,41179.23,Groceries,3286,True
+CUST0013,Diana Young,ajensen@example.com,243-780-8047x6618,22,Male,Nagpur,2023-08-05,46,16076.56,Home & Kitchen,3241,False
+CUST0014,Julie Lee,baileypamela@example.com,+1-513-215-5603x99906,27,Female,Pune,2024-09-28,16,37376.95,Sports,2152,False
+CUST0015,Russell Chavez,melanielewis@example.com,+1-996-872-0476x531,55,Female,Hyderabad,2024-08-29,15,49867.63,Clothing,4174,False
+CUST0016,Taylor Cline,dorothymunoz@example.com,001-668-577-3872x1461,23,Male,Delhi,2025-07-13,10,31558.58,Home & Kitchen,4885,True
+CUST0017,Brandon Richmond,michael53@example.org,283.627.5708,42,Female,Nagpur,2026-05-13,30,26691.16,Sports,94,True
+CUST0018,Ms. Grace Harris,framos@example.com,698-610-3173,61,Other,Chennai,2023-09-10,50,32227.61,Electronics,2404,False
+CUST0019,Katherine Rogers,gregory65@example.net,+1-543-531-0830x4666,28,Female,Mumbai,2026-03-16,47,43854.72,Groceries,4100,True
+CUST0020,Robert Clark,chloematthews@example.net,(375)652-1919x836,50,Male,Chennai,2024-03-14,41,25629.31,Clothing,1252,True
+CUST0021,Jennifer Rivera,oramsey@example.org,+1-866-714-2031x246,28,Other,Jaipur,2024-05-12,1,30147.76,Home & Kitchen,159,True
+CUST0022,Ronald Williams,jasonpalmer@example.org,844.372.3836x343,41,Female,Bangalore,2023-09-03,4,12423.14,Sports,645,True
+CUST0023,Meagan Anderson,vargaslisa@example.com,503-878-9713,64,Female,Delhi,2025-01-09,49,26868.96,Clothing,1051,False
+CUST0024,Anthony Jones II,thomas94@example.com,001-284-720-1197x6178,53,Male,Chennai,2026-03-30,34,43685.44,Home & Kitchen,1735,True
+CUST0025,Justin James,brownjoshua@example.net,750-494-2307x2886,63,Female,Kolkata,2023-08-11,43,32668.96,Home & Kitchen,4239,False
+CUST0026,Christopher Grant,robertmelton@example.org,+1-284-407-4088x677,25,Male,Bangalore,2023-06-08,5,17235.24,Sports,4537,True
+CUST0027,Matthew Mullen,johnanderson@example.com,+1-416-627-8603,55,Male,Mumbai,2024-10-17,5,35538.13,Electronics,1875,True
+CUST0028,Jose Porter,jasmineclark@example.org,(833)813-0659x15181,20,Female,Delhi,2025-04-12,33,12281.23,Home & Kitchen,1755,True
+CUST0029,Joshua Tran,plevine@example.com,(257)667-1759x5968,64,Other,Nagpur,2024-08-09,31,12528.36,Home & Kitchen,3334,True
+CUST0030,Crystal Walters,davidsantana@example.com,513-847-0164x7170,24,Male,Kolkata,2024-08-06,23,21467.14,Home & Kitchen,443,True
+CUST0031,Leslie Wright,johnsonscott@example.net,+1-792-275-4078x960,21,Female,Hyderabad,2024-11-23,7,12808.49,Clothing,4393,False
+CUST0032,Juan Moss,stewartryan@example.net,9195235803,26,Female,Pune,2024-05-18,18,23400.09,Electronics,3630,True
+CUST0033,Jesus Wright,gleonard@example.org,765.583.4761x8134,21,Other,Jaipur,2024-01-18,1,48465.31,Clothing,1362,False
+CUST0034,Ronald Perkins,falexander@example.com,(311)229-7239x985,49,Female,Bangalore,2025-11-21,26,45170.92,Clothing,3104,True
+CUST0035,Lori Perez,luisoneal@example.org,983-736-6693x14960,42,Female,Ahmedabad,2025-05-22,19,21438.87,Sports,3986,True
+CUST0036,Christian Flores,bairdjoshua@example.com,+1-376-805-9020x69275,30,Female,Bangalore,2024-07-23,4,29169.42,Sports,499,True
+CUST0037,Wayne Hill,kelly18@example.net,829.243.0066x5779,21,Male,Nagpur,2025-10-26,31,25391.09,Sports,1289,True
+CUST0038,Erica Williams,john82@example.net,001-223-969-7736x63074,50,Male,Pune,2024-03-11,5,29954.24,Clothing,3307,True
+CUST0039,David Zuniga DDS,anthonyrodriguez@example.com,7906150430,54,Male,Nagpur,2023-07-13,39,2467.21,Electronics,3434,True
+CUST0040,Carol Stevens,ihuffman@example.net,+1-202-838-3240x940,34,Male,Hyderabad,2026-04-24,16,13647.92,Clothing,2457,False
+CUST0041,Emily Maxwell,pamelavega@example.org,(268)829-8061x19924,38,Male,Mumbai,2024-11-01,30,31247.38,Sports,819,True
+CUST0042,Ryan Anderson,nhunter@example.com,542-349-8113x1981,52,Male,Jaipur,2023-06-17,17,7056.6,Groceries,563,True
+CUST0043,Megan Pope,garciadavid@example.com,6947498125,41,Female,Pune,2025-06-07,29,41770.38,Groceries,4333,True
+CUST0044,John Rios,pleonard@example.com,(219)411-7373,60,Other,Chennai,2024-05-18,43,5627.53,Clothing,2166,True
+CUST0045,Paul Barton,ijohnson@example.com,2594455207,24,Other,Jaipur,2024-05-29,10,13981.24,Sports,1725,True
+CUST0046,Lindsey Guerra,bweaver@example.net,7007947367,31,Other,Chennai,2023-10-06,33,24682.33,Electronics,756,False
+CUST0047,Rachel Allen,udouglas@example.org,+1-377-731-4576x4778,35,Male,Mumbai,2024-02-08,22,38670.4,Groceries,1323,False
+CUST0048,George Heath,coreysavage@example.com,244-626-5780x77901,53,Other,Kolkata,2025-07-04,36,978.65,Electronics,1221,True
+CUST0049,Tracy Foster,dunnlaura@example.com,560.969.0117x6234,41,Other,Jaipur,2025-07-31,10,21774.44,Electronics,2525,True
+CUST0050,Kathy Aguirre,heatherrivera@example.net,+1-967-531-7400x52969,20,Female,Bangalore,2026-01-23,44,12851.72,Electronics,2897,False
+CUST0051,Laura Cobb,carrdaniel@example.com,001-315-483-5607x5287,57,Other,Pune,2023-10-03,16,43297.98,Clothing,3377,True
+CUST0052,Ronald Wilson,bruce01@example.org,663-459-6030x54405,29,Other,Hyderabad,2023-10-18,27,40210.64,Clothing,2185,True
+CUST0053,Justin Thompson,lewisjason@example.net,873.798.0647x8694,62,Male,Kolkata,2024-04-24,3,43000.37,Clothing,1634,False
+CUST0054,Lisa Lee,andreworr@example.net,799.576.8542x21426,40,Female,Bangalore,2026-04-29,15,1671.39,Clothing,3264,True
+CUST0055,Kevin Reid,heatherramirez@example.com,848.990.9598x949,35,Male,Chennai,2024-12-15,23,32253.35,Home & Kitchen,4392,True
+CUST0056,Lisa Stone DVM,daniel31@example.net,370-702-6602,19,Male,Chennai,2025-04-22,12,29239.19,Groceries,313,True
+CUST0057,Lucas Smith,dalvarado@example.com,(453)713-7834,56,Female,Hyderabad,2026-04-24,47,39428.19,Home & Kitchen,4966,True
+CUST0058,Justin Spencer,kelly11@example.net,992.795.6643,42,Other,Bangalore,2026-03-01,17,2697.13,Home & Kitchen,13,True
+CUST0059,Joshua Howard,imiller@example.net,895.630.3205,41,Female,Delhi,2023-07-09,43,46078.16,Sports,2571,True
+CUST0060,Dr. Edward Graves,robert88@example.net,(482)276-3371x6848,64,Female,Jaipur,2024-01-18,20,33511.2,Groceries,3296,True
+CUST0061,Susan Collins,ipatterson@example.com,+1-749-994-5114x4513,53,Male,Bangalore,2025-04-29,27,33414.01,Home & Kitchen,1425,True
+CUST0062,David Gray,dana63@example.org,972-924-6113,43,Other,Mumbai,2026-05-11,20,14702.23,Home & Kitchen,4751,True
+CUST0063,Linda Ball,christopher14@example.org,741.717.2625,47,Female,Ahmedabad,2023-09-14,44,11078.22,Home & Kitchen,1390,True
+CUST0064,Peter Morales,earias@example.com,8852540885,36,Other,Nagpur,2024-04-20,22,5122.67,Clothing,2542,True
+CUST0065,Catherine Scott,mathewschristine@example.org,739.347.5106x25975,30,Male,Mumbai,2024-08-30,3,12619.71,Home & Kitchen,596,False
+CUST0066,Emily May,erobertson@example.net,458.981.0875,44,Other,Nagpur,2023-12-15,13,36058.12,Home & Kitchen,4049,False
+CUST0067,Ashlee Montoya,brooksdavid@example.org,(604)210-3993x52306,33,Male,Mumbai,2024-02-09,49,43091.81,Electronics,3482,True
+CUST0068,Phillip Quinn,reginahansen@example.com,+1-846-351-6676,29,Other,Jaipur,2025-09-12,30,2985.81,Clothing,994,False
+CUST0069,Mark Lopez,zestes@example.com,220-809-7311x08193,26,Female,Jaipur,2023-06-06,36,29974.89,Home & Kitchen,4135,False
+CUST0070,Nicole Lee,jenniferthompson@example.net,+1-245-334-4323x447,53,Female,Pune,2026-02-15,48,43144.0,Home & Kitchen,2123,True
+CUST0071,Eric Simmons,marciabowen@example.com,980.633.8838x57393,58,Female,Jaipur,2024-07-15,32,31524.05,Groceries,3603,True
+CUST0072,Patricia Baker,hopkinslinda@example.net,(506)998-1223,63,Female,Bangalore,2024-04-30,18,17124.45,Sports,660,True
+CUST0073,Michael Wilson,johnsonjacob@example.com,001-708-676-7248x861,27,Male,Kolkata,2024-08-16,45,8063.86,Clothing,526,False
+CUST0074,Gregory Pham,martin36@example.org,607.905.4021,44,Female,Jaipur,2025-05-25,30,21080.82,Clothing,3441,False
+CUST0075,Michelle Green,michaelmarks@example.com,001-600-206-0308,55,Other,Mumbai,2023-12-15,49,28996.67,Home & Kitchen,48,True
+CUST0076,Tyler Robinson,micheal30@example.net,423-397-0074,37,Female,Kolkata,2023-08-16,35,37502.03,Sports,4941,True
+CUST0077,Lori Payne,bryan37@example.org,6864750105,49,Male,Chennai,2025-06-14,28,24539.28,Home & Kitchen,2753,False
+CUST0078,Rebecca Mclean,jennifer25@example.org,663-878-4349x01325,64,Male,Ahmedabad,2025-01-06,9,49045.74,Sports,220,False
+CUST0079,John Clark,steven65@example.com,630-902-7342x75769,55,Other,Mumbai,2026-01-29,6,32316.11,Clothing,3782,True
+CUST0080,Andrew Adams,tranchristopher@example.net,566-568-5331x4613,21,Female,Kolkata,2025-02-18,21,10977.18,Groceries,2764,False
+CUST0081,William Morton,ethomas@example.org,+1-839-711-2395x7684,35,Female,Chennai,2025-05-28,6,23780.19,Sports,426,True
+CUST0082,Shelby Johnson,anthonymassey@example.com,(759)924-8067x689,32,Other,Delhi,2025-06-17,50,47885.64,Electronics,254,True
+CUST0083,Michael Le,scottsanchez@example.org,001-630-939-5377x7703,30,Male,Nagpur,2024-05-08,10,12307.97,Home & Kitchen,937,True
+CUST0084,Ryan Evans,qlopez@example.net,001-930-599-0848x75121,47,Other,Chennai,2025-06-11,50,18760.31,Sports,4974,True
+CUST0085,Laurie Moody,edwardscourtney@example.net,782.390.2800x38657,28,Female,Delhi,2026-04-08,38,1771.08,Groceries,4716,False
+CUST0086,Stephen Fernandez,brownhaley@example.org,(864)623-6421,43,Other,Bangalore,2024-02-22,5,29808.84,Clothing,834,True
+CUST0087,Aaron Kelley,jo62@example.org,3277911097,61,Other,Delhi,2024-10-12,37,39240.45,Groceries,4364,False
+CUST0088,Deborah Mitchell,fhansen@example.net,882.203.7990,60,Female,Delhi,2023-07-22,33,32553.39,Electronics,3441,False
+CUST0089,Laura Wiggins,johnvillanueva@example.com,4407270246,24,Female,Hyderabad,2024-09-16,41,44632.96,Home & Kitchen,1253,False
+CUST0090,Jack Rivas,thomaspamela@example.com,868-213-5142x15451,29,Other,Jaipur,2023-10-18,42,13869.08,Sports,3960,False
+CUST0091,Nathan Morgan,agonzales@example.com,+1-433-295-6858x8916,45,Other,Nagpur,2024-07-27,18,16454.08,Clothing,709,True
+CUST0092,Julie Day,bkirby@example.com,505-899-3674,46,Male,Ahmedabad,2025-07-10,37,30711.42,Home & Kitchen,2755,True
+CUST0093,Michelle Freeman,fwest@example.org,+1-391-819-4658x14429,49,Female,Pune,2023-12-13,32,10999.93,Groceries,2788,True
+CUST0094,Anthony Roberts,julie18@example.com,(403)721-8182,56,Other,Chennai,2026-02-13,36,1002.48,Clothing,701,True
+CUST0095,Pamela Guzman,murraydiana@example.com,001-539-762-9740x76708,64,Female,Ahmedabad,2024-08-01,36,38029.15,Home & Kitchen,4020,False
+CUST0096,Kiara Kirby,kramirez@example.net,001-531-945-6982,19,Male,Chennai,2023-11-01,15,20517.86,Clothing,2508,True
+CUST0097,Tanya Wood,srodriguez@example.net,(974)262-9156,48,Other,Jaipur,2024-11-20,23,21562.44,Sports,2709,True
+CUST0098,Nicholas Evans,brian32@example.net,704-604-2173x010,62,Female,Chennai,2025-05-03,20,12944.48,Electronics,1577,True
+CUST0099,Sandra Mullen,ymitchell@example.net,(347)795-6941x55412,25,Other,Jaipur,2024-08-30,49,34663.1,Clothing,1772,False
+CUST0100,Kurt Mccullough,craigjones@example.org,(726)970-4756x4255,35,Other,Nagpur,2024-06-01,49,26469.53,Groceries,823,True
+CUST0101,Erin Robertson,robertskevin@example.org,(748)446-3257x8232,36,Male,Hyderabad,2025-05-04,12,15462.25,Sports,1036,True
+CUST0102,Stephanie Watts,millerjacob@example.net,399-244-7264x4998,20,Male,Jaipur,2025-06-05,19,35022.16,Clothing,4021,True
+CUST0103,William Johnson,davistara@example.org,479.850.8692,18,Other,Chennai,2024-01-09,31,24196.35,Groceries,1510,True
+CUST0104,Sydney Green,eperez@example.com,(469)795-3580x654,34,Female,Delhi,2026-03-18,5,20335.02,Electronics,4726,True
+CUST0105,Jeremy Jordan,fsweeney@example.net,+1-361-715-2471,27,Male,Nagpur,2023-12-31,20,4716.45,Clothing,970,False
+CUST0106,Kathy Rivas,iwatkins@example.org,(929)663-7254x89171,56,Other,Nagpur,2025-06-06,15,38896.83,Home & Kitchen,3690,False
+CUST0107,Nathan Johnson,richnicholas@example.org,001-701-714-0821x3639,37,Other,Kolkata,2023-07-18,20,28647.16,Electronics,4994,True
+CUST0108,Jocelyn Wiggins,ngates@example.org,001-475-885-4956x872,31,Other,Bangalore,2025-04-26,17,33191.19,Clothing,1964,True
+CUST0109,Brenda Miller,zmendoza@example.org,729-514-3644x35272,53,Male,Pune,2025-02-15,1,20721.62,Sports,3849,True
+CUST0110,Jeffrey Stewart,heidihenson@example.net,2992760815,20,Male,Chennai,2024-09-19,46,14494.56,Home & Kitchen,583,True
+CUST0111,Brenda Anthony,dhughes@example.net,001-419-949-9134x01554,34,Other,Nagpur,2026-01-03,43,40293.33,Clothing,3482,True
+CUST0112,Mr. Dennis Dominguez MD,zpalmer@example.com,308.790.6671x717,52,Male,Pune,2024-12-22,18,41418.24,Electronics,488,True
+CUST0113,Kimberly Cox,jenniferjenkins@example.org,+1-937-757-4337x0497,37,Other,Nagpur,2025-12-14,19,22238.1,Home & Kitchen,2491,False
+CUST0114,Mr. Robert Gonzalez MD,iestrada@example.net,001-330-635-4880x37538,35,Other,Jaipur,2026-03-02,32,22169.06,Sports,326,False
+CUST0115,Lisa Mayo,david14@example.net,258.309.2317x9370,65,Female,Nagpur,2026-03-23,17,1780.31,Clothing,4712,True
+CUST0116,Megan Paul,ana91@example.org,+1-618-722-3176x8618,61,Female,Nagpur,2025-04-05,3,38273.9,Clothing,3854,False
+CUST0117,Heather Gross,woodsheather@example.org,934-559-8988x479,35,Male,Nagpur,2024-09-24,28,31921.84,Home & Kitchen,747,False
+CUST0118,Charles Wyatt,gabrielle66@example.net,401.994.3017x817,40,Female,Hyderabad,2024-08-06,21,33671.61,Clothing,2701,False
+CUST0119,Benjamin Olson,walshlisa@example.net,989-956-0285x1256,62,Female,Chennai,2026-02-04,43,47287.08,Sports,300,False
+CUST0120,Louis Mcintosh,cainjose@example.org,431-962-8757x43761,23,Female,Chennai,2024-02-28,21,6238.12,Home & Kitchen,4215,True
+CUST0121,Glen Murray,maria64@example.com,259.541.9577x9224,60,Other,Ahmedabad,2025-12-26,27,3183.1,Sports,2963,False
+CUST0122,Shelly Nelson,valeriefrank@example.org,276-435-5271x47189,58,Female,Mumbai,2024-11-03,14,13719.28,Clothing,2359,False
+CUST0123,Wendy Oneill,jerry04@example.net,+1-638-688-8457x059,62,Female,Delhi,2025-09-11,2,48670.77,Sports,1960,True
+CUST0124,Patricia Gillespie,harrissteven@example.net,+1-860-608-5296,37,Other,Mumbai,2025-04-18,36,20695.54,Clothing,929,False
+CUST0125,Amy Baker,smithbradley@example.org,898-689-0199x853,25,Other,Pune,2025-06-27,32,46666.33,Groceries,4168,True
+CUST0126,Alison Johnston,michael89@example.net,665.590.5321x428,44,Female,Ahmedabad,2025-07-29,16,23110.93,Clothing,3142,True
+CUST0127,Terry Jackson,ramirezjoshua@example.org,001-870-353-8325,56,Other,Pune,2026-03-16,5,14174.25,Home & Kitchen,2784,True
+CUST0128,Lisa Andrews,robert94@example.net,001-225-791-0383x221,18,Female,Chennai,2026-04-13,38,29206.21,Home & Kitchen,1217,False
+CUST0129,Micheal Jackson,jeremybutler@example.com,+1-656-956-4897x70840,52,Female,Hyderabad,2023-11-03,22,27819.91,Sports,3090,False
+CUST0130,Maria Becker,ddawson@example.net,(336)498-7619x335,38,Male,Bangalore,2026-02-27,37,19457.06,Home & Kitchen,357,True
+CUST0131,Michael Butler,campbelljackie@example.com,398-746-7445,65,Female,Kolkata,2025-01-13,25,49426.49,Clothing,4057,True
+CUST0132,Bonnie Gregory,moranmegan@example.org,(937)333-3203x875,26,Other,Nagpur,2025-07-29,22,43550.17,Home & Kitchen,816,False
+CUST0133,Aaron Li,hernandezalex@example.net,001-515-389-7129x8095,18,Other,Pune,2024-08-17,27,43611.18,Clothing,612,False
+CUST0134,Susan Powers,kevinholmes@example.net,(842)379-9760x4848,34,Female,Nagpur,2023-05-21,45,20175.42,Electronics,2691,False
+CUST0135,Raven Phillips,vasquezvictor@example.com,349.379.4825x6161,38,Other,Ahmedabad,2026-01-07,35,2277.01,Electronics,1923,True
+CUST0136,John Fernandez,melissa81@example.com,(736)516-7933,32,Other,Delhi,2025-09-13,28,48927.72,Electronics,3634,True
+CUST0137,Michael Hendrix,crystal48@example.net,9969594224,62,Female,Mumbai,2025-08-26,3,16556.55,Electronics,2403,True
+CUST0138,Veronica Hernandez,mvillanueva@example.net,+1-753-243-5041,41,Female,Pune,2025-08-27,16,26792.73,Sports,1475,True
+CUST0139,Ann Decker,kristen61@example.net,614-528-7340,29,Male,Nagpur,2023-10-18,25,31175.66,Clothing,4076,True
+CUST0140,George Harris,cherrera@example.net,+1-720-219-0675,32,Female,Chennai,2026-04-15,30,13138.67,Electronics,3811,True
+CUST0141,Steven Nguyen,amysanchez@example.net,326-987-7971x683,61,Other,Pune,2025-11-15,5,22365.62,Groceries,4813,True
+CUST0142,David Stephens,vbutler@example.org,769.642.3134x9241,58,Female,Chennai,2023-12-22,30,42342.54,Clothing,3151,False
+CUST0143,Andrew Warner,beardyvette@example.org,4698473342,24,Male,Kolkata,2026-05-01,37,18268.48,Groceries,2418,True
+CUST0144,Adrian Thomas,wernermaria@example.org,511.972.8804x37205,60,Female,Chennai,2024-09-10,1,28513.49,Electronics,4967,False
+CUST0145,Travis Hampton,shawn06@example.net,001-399-712-2639,36,Male,Nagpur,2026-02-27,23,11340.72,Clothing,2053,True
+CUST0146,Alexander Fitzgerald,bbender@example.net,(740)820-6025,58,Male,Mumbai,2025-11-29,20,39536.22,Electronics,4747,True
+CUST0147,Joseph Taylor,xblack@example.net,(845)743-5939x73238,64,Male,Delhi,2024-02-17,19,16672.6,Home & Kitchen,1438,True
+CUST0148,Michael Austin,irangel@example.com,396.962.4456,26,Other,Hyderabad,2024-04-09,34,25338.84,Groceries,1347,True
+CUST0149,Chad Quinn,charlesryan@example.org,+1-999-764-7758x8605,48,Female,Hyderabad,2023-08-28,8,23682.4,Electronics,1153,True
+CUST0150,Veronica Hudson,shortkirsten@example.org,421.945.0766x721,61,Other,Kolkata,2024-03-02,36,18605.86,Home & Kitchen,114,True
+CUST0151,Dylan Morrison,chad76@example.com,001-220-999-8804x643,52,Male,Ahmedabad,2025-03-28,24,33805.0,Groceries,4788,False
+CUST0152,Grace Ross,gtyler@example.com,001-546-611-5791,58,Female,Delhi,2025-07-16,44,12074.18,Electronics,4599,True
+CUST0153,Matthew Frazier,kathrynbaldwin@example.org,5704366868,57,Male,Delhi,2024-01-03,41,41280.84,Groceries,3344,True
+CUST0154,Mark Hinton,omarwilliams@example.org,7775100151,26,Male,Mumbai,2024-02-21,20,49798.41,Electronics,796,True
+CUST0155,Scott Ferguson,sprice@example.com,853-527-4724,52,Male,Kolkata,2025-10-23,30,18865.07,Sports,3433,True
+CUST0156,Marisa Nelson,marissavaughn@example.org,+1-513-453-1272,44,Other,Delhi,2024-10-04,32,30974.78,Groceries,268,True
+CUST0157,Ashlee Miller,andersonkaitlyn@example.net,(870)702-5212,31,Female,Ahmedabad,2025-09-24,16,42844.78,Electronics,3009,True
+CUST0158,Laura Stephens,smithgabriel@example.com,4077742268,21,Female,Chennai,2024-11-05,13,48426.24,Home & Kitchen,750,True
+CUST0159,Joshua Moore,stephen40@example.org,(423)725-8536x31542,59,Other,Nagpur,2025-04-11,2,3003.64,Groceries,1995,True
+CUST0160,Hannah Beck,stephanie43@example.net,+1-800-269-9532x74850,54,Male,Delhi,2026-04-05,49,27933.29,Sports,1769,True
+CUST0161,Amanda Gregory,drakerachel@example.com,+1-659-571-2186x20452,39,Male,Nagpur,2024-07-04,1,14225.1,Clothing,1064,True
+CUST0162,Kimberly Whitehead,hrivera@example.org,4945575220,29,Male,Mumbai,2024-03-20,9,1235.59,Clothing,4823,True
+CUST0163,Melissa Johnson,darinhansen@example.org,001-852-394-8141x740,19,Male,Chennai,2024-01-02,4,6774.55,Home & Kitchen,4309,True
+CUST0164,Casey Lee,kelsey22@example.org,(604)379-6228x2316,65,Male,Ahmedabad,2024-07-03,29,39011.84,Sports,4863,True
+CUST0165,Barry Green,bjones@example.org,298-263-6367x93905,46,Other,Bangalore,2025-11-21,40,2646.57,Sports,2470,False
+CUST0166,Ronnie Wilson,jenniferpark@example.com,247.556.9667x415,59,Male,Mumbai,2024-06-08,31,42441.28,Home & Kitchen,884,False
+CUST0167,Paul Shea,lreyes@example.com,(633)588-8500,63,Female,Delhi,2024-07-04,6,16444.54,Clothing,538,True
+CUST0168,Amanda Weaver,edward48@example.org,632.978.4565,35,Other,Nagpur,2024-08-10,36,35751.56,Home & Kitchen,4893,True
+CUST0169,Crystal Jones,jade03@example.org,2904583332,47,Other,Nagpur,2024-03-20,28,5409.33,Electronics,4516,True
+CUST0170,James Kramer,tamara59@example.com,621-405-7165,45,Female,Bangalore,2024-01-29,27,17277.12,Home & Kitchen,3266,False
+CUST0171,Tracy Rowe MD,strongcharles@example.com,(763)690-3940x959,64,Male,Hyderabad,2024-04-29,28,15969.92,Groceries,3066,True
+CUST0172,Rhonda Edwards,proctormark@example.com,229-428-2650x6050,61,Female,Delhi,2025-06-24,6,41672.71,Electronics,3537,True
+CUST0173,Patricia Dunn,jason98@example.org,2093683821,65,Other,Hyderabad,2026-04-28,9,28040.35,Sports,4600,True
+CUST0174,Kayla Williams,bmurray@example.net,(423)943-8372,60,Male,Kolkata,2025-05-26,23,43743.56,Home & Kitchen,421,True
+CUST0175,Michael Holland,lgarcia@example.com,285.492.6602x79860,56,Female,Hyderabad,2024-07-02,7,29106.97,Clothing,1267,False
+CUST0176,Elijah Burns,kylemarsh@example.org,8559217524,32,Male,Hyderabad,2025-12-17,36,18694.27,Groceries,4703,True
+CUST0177,Adam Hawkins,angelariley@example.net,336-846-4410x651,45,Other,Nagpur,2025-11-18,40,33911.35,Sports,215,True
+CUST0178,Jacob Miller,jonathanbarnes@example.org,516.857.4423x336,19,Male,Chennai,2024-09-06,45,38239.27,Groceries,2875,True
+CUST0179,Mark Callahan,ncarney@example.org,419.722.7489,29,Male,Nagpur,2025-06-11,43,20338.83,Clothing,251,True
+CUST0180,Cathy Dixon,morenoerica@example.org,250.879.6754x699,65,Other,Bangalore,2023-07-25,25,21281.71,Groceries,1289,True
+CUST0181,Rebecca Chavez,brandi07@example.org,446-796-9643,37,Other,Hyderabad,2024-04-21,50,47099.67,Sports,695,True
+CUST0182,Travis Graves,marvin90@example.org,001-882-593-9809,27,Male,Nagpur,2024-03-07,4,33861.45,Groceries,3629,False
+CUST0183,Tyler Shepard,uhowell@example.com,(245)882-8358x154,49,Other,Ahmedabad,2025-03-29,27,14021.76,Sports,932,True
+CUST0184,Clayton Harris,brittanyspencer@example.net,(903)905-9068,45,Male,Chennai,2024-09-25,44,34085.07,Home & Kitchen,4316,True
+CUST0185,Erik Gonzalez,edward37@example.com,+1-952-933-0927,20,Male,Kolkata,2024-10-07,39,3211.71,Clothing,2469,True
+CUST0186,Emily Parrish,gileslaura@example.com,(879)251-8498x8659,26,Female,Chennai,2023-12-29,21,6439.23,Home & Kitchen,3527,True
+CUST0187,Patrick Willis,qpope@example.com,398.650.3279x9802,26,Female,Jaipur,2024-04-06,46,11890.48,Sports,2901,True
+CUST0188,Ryan Wilson,ghicks@example.net,968-345-9042,43,Other,Mumbai,2024-12-04,28,1427.71,Electronics,2564,False
+CUST0189,Mrs. Kelly Wallace MD,karla44@example.org,(237)458-5839x807,54,Female,Kolkata,2024-02-14,19,6201.08,Electronics,2660,True
+CUST0190,James Beard,wendybaker@example.org,502-322-9216,57,Female,Hyderabad,2025-12-09,6,22117.23,Electronics,1993,False
+CUST0191,Jacqueline Wong,ufaulkner@example.com,+1-443-645-2964x3366,55,Female,Jaipur,2024-11-23,6,20090.45,Groceries,2781,True
+CUST0192,Jennifer Farley,morsedeborah@example.com,726.906.7850,39,Male,Delhi,2025-05-01,33,31844.62,Sports,4177,True
+CUST0193,Nicholas Cummings,ryanjohnson@example.com,5945024034,40,Female,Pune,2024-03-14,16,5588.82,Groceries,1616,True
+CUST0194,Jonathan Thomas,rmontgomery@example.net,001-668-743-8898x7349,56,Male,Delhi,2026-04-15,12,47588.96,Home & Kitchen,3800,False
+CUST0195,Denise Serrano,zperez@example.org,(947)949-4974,61,Other,Nagpur,2023-05-20,21,43280.22,Groceries,1236,False
+CUST0196,Thomas Cuevas,spenceremily@example.org,(759)307-8956x0757,22,Female,Ahmedabad,2024-09-02,41,15489.61,Groceries,4844,True
+CUST0197,Mark West,mariah96@example.net,648.901.7608,40,Other,Delhi,2024-04-14,20,23356.25,Electronics,466,True
+CUST0198,Kenneth Shaw,davidroberts@example.com,367-228-2914,36,Male,Delhi,2024-08-04,40,29906.95,Home & Kitchen,3790,True
+CUST0199,Sierra Valdez,cnorman@example.com,302-321-4314x46620,46,Other,Bangalore,2024-01-02,21,30447.79,Sports,1235,True
+CUST0200,Brian Flores,raymond44@example.com,6802269582,46,Male,Hyderabad,2023-12-19,46,4674.29,Clothing,320,True
